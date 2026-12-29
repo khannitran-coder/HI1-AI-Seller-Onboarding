@@ -234,3 +234,10 @@ Nguồn của phần công cụ v0.2: skill vận hành nội bộ của nhóm (
 - seller-cms-entry thu về form Quản lý sản phẩm và xem trạng thái; form Đối tác/Thương hiệu chuyển cho hi1-mo-shop để không trùng quy tắc. seller-contract-draft ghi rõ cần Windows có Word/Excel qua Cowork.
 - Dữ liệu thật vẫn chờ COO duyệt D-07a/D-07b/D-08b; trước đó chỉ chạy SIM trong Project thử nghiệm. Chưa có ca kiểm thử cho hai Skill này.
 - Cập nhật README, docs/02, docs/11, docs/12, docs/13, tests/test-cases.md, project/cai-dat-claude.md. build_skills --check đạt 9 Skill.
+
+## Thêm plugin hi1-seller-contract-pack 1.4.0 — 2026-12-29
+
+- Lý do: cập nhật bộ mẫu hợp đồng 26/12/2026 thay mẫu 11.11.2026.
+- Thêm plugins/hi1-seller-contract-pack-v13/ gồm hướng dẫn, script, cấu hình Drive và các tệp mẫu trong mau/.
+- Lưu ý khi review: tệp mẫu có số tài khoản công ty và phụ lục giá Viettel Post có chữ ký, con dấu, trái với docs/04 (phân loại dữ liệu); người dùng đã được báo và quyết định tải đủ. Giấy ủy quyền không đưa vào repo.
+- 14 ca chưa chạy. Chưa có xác nhận pháp chế/COO duyệt bộ mẫu.

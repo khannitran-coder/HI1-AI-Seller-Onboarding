@@ -1,0 +1,33 @@
+{
+  "_ghi_chu": "Cấu hình Google Drive công ty cho skill hi1-seller-contract-pack. Giá trị null = chưa điền: skill sẽ dừng và báo đúng tên khóa còn thiếu. ID thư mục là đoạn sau /folders/ trong link Drive. Xem README.md của plugin.",
+
+  "nha_ban_root": "1H3TQ6dgoAGYdGT-aVOH26k3ylDLSMWKv",
+  "_nha_ban_root": "Thư mục gốc NHÀ BÁN: mỗi nhà bán một thư mục con, có thể có thư mục con 'HỢP ĐỒNG'. Bee xác nhận 09/12/2026. Tài khoản Google gắn với connector phải được chia sẻ thư mục này.",
+
+  "ten_thu_muc_hop_dong": "HỢP ĐỒNG",
+
+  "doi_soat_folder": null,
+  "doi_soat_muc_dich": "Đối chiếu tên pháp lý, MST, người đại diện, STK/ngân hàng, giá với dữ liệu đã chốt.",
+
+  "mau_folder": "1r3ikAaeedg9FGRTnSZFBSFRLBNplheaC",
+  "_mau_folder": "Thư mục 'HĐMC MỚI T12.25': bộ mẫu cập nhật 26/12/2026.",
+  "mau_ngay_cap_nhat": "2026-12-26",
+  "mau_hop_dong_ten": "01_Hop_dong_nha_ban_Hi1.docx",
+  "mau_affiliate_ten": "02_Phu_luc_Affiliate_Hi1.docx",
+  "mau_bang_gia_ten": "PL GIÁ BÁN CÓ AFFILIATE.xlsx",
+  "tai_lieu_kem_theo": ["03_Quy_trinh_van_hanh_Hi1.docx", "04_Chinh_sach_doi_tra_Hi1.docx"],
+
+  "mau_vtp_uyquyen_folder": "1r3ikAaeedg9FGRTnSZFBSFRLBNplheaC",
+  "_mau_vtp_uyquyen_folder": "Thư mục chứa VTP.pdf và Ủy quyền KTA scan.pdf (cùng thư mục bộ mẫu mới).",
+  "mau_vtp_ten": "VTP.pdf",
+  "mau_uyquyen_ten": "Ủy quyền KTA scan.pdf",
+
+  "kho_tri_thuc": {
+    "noi_luu": "project",
+    "folder": null,
+    "tep": ["hop-dong.md", "don-hang-thanh-toan.md", "affiliate.md"],
+    "_ghi_chu": "noi_luu = 'project' (đọc trong project Claude) hoặc 'drive' (điền folder = ID thư mục Drive chứa 3 tệp)."
+  },
+
+  "tmp_toi_thieu_gb": 1
+}

@@ -1,0 +1,5 @@
+{
+  "name": "hi1-seller-contract-pack-v13",
+  "description": "Lập lại bộ hợp đồng hợp tác Hi1 cho một nhà bán đủ giấy tờ, đọc hồ sơ, đối soát và mẫu từ Google Drive công ty, lưu bản cuối lên Drive: hợp đồng, phụ lục Affiliate, Excel bảng giá, gộp 1 file PDF. Cần connector Google Drive và Google Sheets.",
+  "version": "1.4.0"
+}
